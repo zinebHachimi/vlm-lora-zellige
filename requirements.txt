@@ -1,0 +1,6 @@
+transformers>=4.56
+accelerate
+bitsandbytes
+pillow
+pandas
+matplotlib

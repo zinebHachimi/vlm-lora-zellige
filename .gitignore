@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Données et poids lourds : ne pas mettre dans Git
+data/images*/
+*.safetensors
+*.pt
+*.bin
+*.ckpt
+loras/

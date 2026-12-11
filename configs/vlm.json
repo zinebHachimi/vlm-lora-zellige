@@ -1,0 +1,14 @@
+{
+    "models": {
+        "smolvlm": "HuggingFaceTB/SmolVLM-500M-Instruct",
+        "qwen2vl": "Qwen/Qwen2-VL-2B-Instruct"
+    },
+    "precisions": [
+        "fp16",
+        "8bit",
+        "4bit"
+    ],
+    "image_size": 448,
+    "max_new_tokens": 60,
+    "prompt": "Describe this image in one short sentence for a text-to-image training dataset. Mention the main subject, the dominant colors and the pattern."
+}
