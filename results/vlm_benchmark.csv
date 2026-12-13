@@ -1,0 +1,7 @@
+model,precision,n_images,vram_peak_gb,avg_time_s
+qwen2vl,4bit,500,1.56,2.113
+qwen2vl,8bit,500,2.38,7.693
+qwen2vl,fp16,500,4.17,1.936
+smolvlm,4bit,500,0.82,1.809
+smolvlm,8bit,500,1.13,4.362
+smolvlm,fp16,500,1.37,1.543

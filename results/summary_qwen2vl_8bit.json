@@ -1,0 +1,1 @@
+{"model": "qwen2vl", "precision": "8bit", "n_images": 500, "vram_peak_gb": 2.38, "avg_time_s": 7.693}
