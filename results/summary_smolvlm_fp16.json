@@ -1,0 +1,1 @@
+{"model": "smolvlm", "precision": "fp16", "n_images": 500, "vram_peak_gb": 1.37, "avg_time_s": 1.543}
